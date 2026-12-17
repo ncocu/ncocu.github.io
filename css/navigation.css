@@ -1,0 +1,30 @@
+.portfolio-nav .button {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 38px;
+  padding: 6px 8px;
+  border-radius: 2px;
+  background: #131314;
+  color: #dfdfdf;
+  font: 16px/1.35 'Source Code Pro', monospace;
+  text-decoration: none;
+}
+.portfolio-nav .button:hover {
+  background: #4f2537;
+}
+.portfolio-nav .button:focus-visible {
+  outline: 2px solid #dfdfdf;
+  outline-offset: -2px;
+}
+.portfolio-nav .button:active,
+.portfolio-nav .button[aria-current] {
+  background: #c1aebf;
+  color: #131314;
+}
+@media (max-width: 767px) {
+  .portfolio-nav .button {
+    min-height: 33px;
+    font-size: 14px;
+  }
+}
