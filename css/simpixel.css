@@ -1,0 +1,51 @@
+.simpixel-page .div--u-i983l77ca {
+  display: grid;
+  grid-template-columns: minmax(155px, 16%) minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+}
+.simpixel-page .div--u-iu5dsi0lj {
+  position: static;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+.simpixel-page [aria-current="page"] {
+  outline: 1px solid currentColor;
+  outline-offset: -1px;
+}
+.simpixel-content {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+.simpixel-direct {
+  justify-self: end;
+  font: 14px 'Source Code Pro', monospace;
+  color: #dfdfdf;
+}
+.simpixel-content iframe {
+  display: block;
+  width: 100%;
+  height: max(75vh, 750px);
+  border: 1px solid #dfdfdf;
+  background: #193958;
+}
+@media (max-width: 767px) {
+  .simpixel-page .div--u-i983l77ca {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 18px 15px 20px 0;
+    gap: 14px;
+  }
+  .simpixel-page .div--u-iu5dsi0lj {
+    flex-direction: row;
+    align-items: center;
+  }
+  .simpixel-page .div--u-iwccqjjl5 {
+    padding-block: 4px;
+  }
+  .simpixel-content iframe {
+    height: 83svh;
+  }
+}
